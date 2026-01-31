@@ -244,3 +244,88 @@
     }
   }
   
+/* =====================
+   BANNER PROFILE
+===================== */
+.banner img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+  }
+  
+  /* =====================
+     PROFILE CONTENT
+  ===================== */
+  .profile {
+    padding: 60px 0;
+    background-color: #fff7cc; /* kuning soft */
+  }
+  
+  .profile h2 {
+    margin-top: 32px;
+    margin-bottom: 12px;
+    color: #000;
+    font-size: 24px;
+  }
+  
+  .profile p {
+    margin-bottom: 16px;
+    color: #333;
+    line-height: 1.8;
+  }
+  
+  .profile ul {
+    margin-top: 12px;
+    padding-left: 20px;
+  }
+  
+  .profile ul li {
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  /* =====================
+     CONTAINER (PASTIKAN ADA)
+  ===================== */
+  .container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+  }
+  
+  /* =====================
+     FOOTER
+  ===================== */
+  footer {
+    background-color: #FF4E88; /* pink fanta */
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 14px;
+  }
+  
+  /* =====================
+     RESPONSIVE MOBILE
+  ===================== */
+  @media (max-width: 768px) {
+  
+    .banner img {
+      height: 200px;
+    }
+  
+    .profile {
+      padding: 40px 0;
+    }
+  
+    .profile h2 {
+      font-size: 20px;
+    }
+  
+    .profile p,
+    .profile ul li {
+      font-size: 14px;
+    }
+  }
+  
